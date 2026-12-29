@@ -6,66 +6,61 @@
   <title>Thiệp Mời Tốt Nghiệp · Nguyễn Văn Quân · HCM-UTE</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --font-serif: 'Cormorant Garamond', 'Palatino Linotype', 'Book Antiqua', 'Times New Roman', serif;
+      --p-bg-a: #162b4d;
+      --p-bg: #0b1629;
+      --p-bg-deep: #070f1c;
+      --p-surface: rgba(255, 255, 255, 0.045);
+      --p-surface-strong: rgba(14, 28, 52, 0.92);
+      --p-ink: #f7f2e7;
+      --p-muted: rgba(247, 242, 231, 0.72);
+      --p-gold-1: #f5dfb0;
+      --p-gold-2: #d3aa5c;
+      --p-gold-3: #b08234;
+      --p-accent: #e1be74;
+      --p-line: rgba(225, 190, 116, 0.24);
+      --p-line-strong: rgba(225, 190, 116, 0.5);
+      --p-chip: rgba(225, 190, 116, 0.1);
+      --p-btn-ink: #1a1204;
+      --font-script: 'Dancing Script', 'Segoe Script', 'Palatino Linotype', serif;
+      --font-serif: 'Cormorant Garamond', 'Palatino Linotype', 'Times New Roman', serif;
       --font-sans: 'Be Vietnam Pro', 'Segoe UI', system-ui, -apple-system, sans-serif;
-    }
-    body {
-      --p-bg-a: #162b4d; --p-bg: #0b1629; --p-bg-deep: #070f1c;
-      --p-surface: rgba(255,255,255,0.045); --p-surface-strong: rgba(14,28,52,0.9);
-      --p-ink: #f7f2e7; --p-muted: rgba(247,242,231,0.72);
-      --p-foil-1: #f5dfb0; --p-foil-2: #d3aa5c; --p-foil-3: #b08234;
-      --p-accent: #e1be74; --p-line: rgba(225,190,116,0.24); --p-line-strong: rgba(225,190,116,0.5);
-      --p-chip: rgba(225,190,116,0.1); --p-btn-ink: #1a1204; --p-grain: 0.045;
-      margin: 0; font-family: var(--font-sans); color: var(--p-ink);
-      background: radial-gradient(ellipse 85% 55% at 50% 0%, var(--p-bg-a) 0%, transparent 68%), linear-gradient(180deg, var(--p-bg) 0%, var(--p-bg-deep) 100%);
-      background-attachment: fixed; -webkit-font-smoothing: antialiased; overflow-x: hidden;
-    }
-    body[data-palette="ivory"] {
-      --p-bg-a: #fffefb; --p-bg: #f8f3ea; --p-bg-deep: #efe6d6;
-      --p-surface: rgba(255,255,255,0.74); --p-surface-strong: rgba(252,248,241,0.94);
-      --p-ink: #241c14; --p-muted: rgba(36,28,20,0.66);
-      --p-foil-1: #c99a54; --p-foil-2: #9b6c2c; --p-foil-3: #784f1b;
-      --p-accent: #9a6b2e; --p-line: rgba(154,107,46,0.22); --p-line-strong: rgba(154,107,46,0.45);
-      --p-chip: rgba(154,107,46,0.08); --p-btn-ink: #fffaf2; --p-grain: 0.03;
-    }
-    body[data-palette="emerald"] {
-      --p-bg-a: #1c4a3c; --p-bg: #0e261f; --p-bg-deep: #081813;
-      --p-surface: rgba(255,255,255,0.045); --p-surface-strong: rgba(14,38,31,0.9);
-      --p-ink: #f5f1e6; --p-muted: rgba(245,241,230,0.72);
-      --p-foil-1: #f4dfad; --p-foil-2: #d4ad63; --p-foil-3: #ac8236;
-      --p-accent: #e0bf7a; --p-line: rgba(224,191,122,0.24); --p-line-strong: rgba(224,191,122,0.5);
-      --p-chip: rgba(224,191,122,0.1); --p-btn-ink: #1a1204; --p-grain: 0.045;
-    }
-    body[data-palette="burgundy"] {
-      --p-bg-a: #5e1d2d; --p-bg: #310e17; --p-bg-deep: #1c080d;
-      --p-surface: rgba(255,255,255,0.045); --p-surface-strong: rgba(49,14,23,0.92);
-      --p-ink: #f9f2eb; --p-muted: rgba(249,242,235,0.72);
-      --p-foil-1: #f7dfd0; --p-foil-2: #dfb097; --p-foil-3: #b88267;
-      --p-accent: #e7bfa7; --p-line: rgba(231,191,167,0.24); --p-line-strong: rgba(231,191,167,0.48);
-      --p-chip: rgba(231,191,167,0.1); --p-btn-ink: #240c10; --p-grain: 0.045;
-    }
-    body[data-palette="noir"] {
-      --p-bg-a: #292a32; --p-bg: #141519; --p-bg-deep: #0b0c0f;
-      --p-surface: rgba(255,255,255,0.04); --p-surface-strong: rgba(20,21,25,0.92);
-      --p-ink: #f4f5f7; --p-muted: rgba(244,245,247,0.68);
-      --p-foil-1: #f2f4f8; --p-foil-2: #c5cad4; --p-foil-3: #8f96a3;
-      --p-accent: #d4d8e0; --p-line: rgba(212,216,224,0.22); --p-line-strong: rgba(212,216,224,0.46);
-      --p-chip: rgba(255,255,255,0.07); --p-btn-ink: #111216; --p-grain: 0.04;
     }
 
     *, *::before, *::after { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     a { color: inherit; text-decoration: none; }
     .hidden { display: none !important; }
-    .foil-text { background: linear-gradient(125deg, var(--p-foil-3) 0%, var(--p-foil-1) 36%, var(--p-foil-2) 68%, var(--p-foil-1) 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
-    .foil-bg { background: linear-gradient(135deg, var(--p-foil-1) 0%, var(--p-foil-2) 58%, var(--p-foil-3) 100%); color: var(--p-btn-ink); }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      color: var(--p-ink);
+      background:
+        radial-gradient(ellipse 85% 55% at 50% 0%, var(--p-bg-a) 0%, transparent 68%),
+        linear-gradient(180deg, var(--p-bg) 0%, var(--p-bg-deep) 100%);
+      background-attachment: fixed;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    .gold-text {
+      background: linear-gradient(120deg, var(--p-gold-3) 0%, var(--p-gold-1) 38%, var(--p-gold-2) 68%, var(--p-gold-1) 100%);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+      -webkit-box-decoration-break: clone; box-decoration-break: clone;
+      padding: 0.16em 0.16em 0.3em 0.08em;
+      margin: -0.16em -0.16em -0.3em -0.08em;
+    }
+    .gold-bg {
+      background: linear-gradient(135deg, var(--p-gold-1) 0%, var(--p-gold-2) 60%, var(--p-gold-3) 100%);
+      color: var(--p-btn-ink);
+    }
     .paper-overlay {
       position: fixed; inset: 0; pointer-events: none; z-index: 0;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
-      background-size: 160px 160px; opacity: var(--p-grain); mix-blend-mode: overlay;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+      background-size: 160px 160px; opacity: 0.04; mix-blend-mode: overlay;
     }
     .lux-panel { background: var(--p-surface); border: 1px solid var(--p-line); backdrop-filter: blur(8px); border-radius: 18px; }
     .wrap { max-width: 1020px; margin: 0 auto; padding: 0 20px; }
@@ -75,7 +70,7 @@
     /* Nav */
     .nav { position: sticky; top: 0; z-index: 30; background: var(--p-surface-strong); border-bottom: 1px solid var(--p-line); backdrop-filter: blur(14px); }
     .nav-inner { height: 56px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-    .nav-links { display: none; gap: 20px; font-size: 12.5px; color: var(--p-muted); }
+    .nav-links { display: none; gap: 22px; font-size: 12.5px; color: var(--p-muted); }
     .nav-links a:hover { color: var(--p-ink); }
     @media (min-width: 760px) { .nav-links { display: flex; } }
     .btn {
@@ -84,7 +79,7 @@
       cursor: pointer; transition: opacity 0.15s ease; display: inline-flex; align-items: center; justify-content: center; gap: 7px;
     }
     .btn:hover { opacity: 0.86; }
-    .btn-foil { border: none; font-weight: 600; }
+    .btn-gold { border: none; font-weight: 600; }
 
     /* Sections */
     section { position: relative; z-index: 2; padding: 54px 0; }
@@ -92,16 +87,23 @@
     .sec-head { text-align: center; margin-bottom: 32px; }
     .sec-title { margin: 8px 0 0; font-family: var(--font-serif); font-size: clamp(32px, 5vw, 44px); font-weight: 700; }
 
-    /* 1. Hero */
-    .hero-card { position: relative; border-radius: 26px; padding: 44px 24px; text-align: center; overflow: hidden; box-shadow: 0 36px 80px -30px rgba(0,0,0,0.45); }
-    @media (min-width: 680px) { .hero-card { padding: 56px 52px; } }
-    .hero-frame { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
-    .hero-content { position: relative; z-index: 2; max-width: 620px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 16px; }
-    .photo-arch { width: 196px; aspect-ratio: 3 / 4; border-radius: 999px 999px 18px 18px; padding: 3px; background: linear-gradient(155deg, var(--p-foil-1), var(--p-foil-3)); box-shadow: 0 24px 54px -20px rgba(0,0,0,0.5); }
-    .photo-arch-in { width: 100%; height: 100%; border-radius: 999px 999px 15px 15px; overflow: hidden; background: var(--p-bg-a); display: flex; align-items: center; justify-content: center; }
-    .photo-arch-in img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .hero-name { margin: 0; font-family: var(--font-serif); font-size: clamp(40px, 7vw, 64px); font-weight: 700; line-height: 1.05; }
-    .hero-degree { margin: 4px 0 0; font-family: var(--font-serif); font-style: italic; font-size: clamp(22px, 3.4vw, 29px); font-weight: 600; }
+    /* 1. Hero (Clean Spacing + Exact Arched Gold Portrait, zero overlap) */
+    .hero-card { position: relative; border-radius: 26px; padding: 44px 22px; text-align: center; box-shadow: 0 36px 80px -30px rgba(0,0,0,0.48); }
+    @media (min-width: 680px) { .hero-card { padding: 60px 52px; } }
+    .hero-content { max-width: 640px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; }
+    .hero-kicker-row { display: flex; align-items: center; justify-content: center; gap: 16px; width: 100%; max-width: 560px; }
+    .hero-dbl-rule { display: none; flex: 1; flex-direction: column; gap: 4px; min-width: 0; }
+    @media (min-width: 560px) { .hero-dbl-rule { display: flex; } }
+    .hero-dbl-rule i { display: block; height: 1px; background: var(--p-line-strong); }
+    .hero-dbl-rule i:last-child { background: var(--p-line); }
+    .hero-kicker-txt { margin: 0; font-size: clamp(11px, 1.8vw, 13.5px); letter-spacing: 0.16em; text-transform: uppercase; font-weight: 600; color: var(--p-ink); line-height: 1.4; }
+    .hero-title-main { margin: 18px 0 0; font-family: var(--font-serif); font-size: clamp(34px, 6.8vw, 58px); font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; line-height: 1.28; color: var(--p-ink); }
+    .hero-name-sub { margin: 8px 0 30px; font-family: var(--font-serif); font-style: italic; font-size: clamp(26px, 4.4vw, 38px); font-weight: 600; line-height: 1.32; }
+    .hero-name-sub { margin: 8px 0 30px; font-family: var(--font-serif); font-style: italic; font-size: clamp(26px, 4.4vw, 38px); font-weight: 600; line-height: 1.48; padding-bottom: 0.34em; margin-bottom: calc(30px - 0.34em); }
+    .photo-arch-hero { width: 100%; max-width: 310px; aspect-ratio: 7 / 10; border-radius: 999px 999px 10px 10px; padding: 4px; background: linear-gradient(155deg, var(--p-gold-1), var(--p-gold-2), var(--p-gold-3)); box-shadow: 0 26px 58px -20px rgba(0,0,0,0.58); margin: 0 auto; }
+    .photo-arch-hero-in { width: 100%; height: 100%; border-radius: 999px 999px 6px 6px; overflow: hidden; background: var(--p-bg-a); }
+    .photo-arch-hero-in img { width: 100%; height: 100%; object-fit: cover; object-position: center center; display: block; }
+    .hero-caption { margin: 26px 0 0; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--p-muted); font-variant-numeric: tabular-nums; line-height: 1.6; }
 
     /* 2. Invitation */
     .star-div { display: flex; align-items: center; justify-content: center; gap: 12px; margin: 16px 0; }
@@ -128,21 +130,13 @@
     .cd-num { margin: 0; font-family: var(--font-serif); font-size: clamp(32px, 6vw, 52px); font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; }
     .cd-lbl { margin: 8px 0 0; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--p-muted); }
 
-    /* 5. Facts & Album */
-    .facts { display: grid; grid-template-columns: 1fr; gap: 12px; margin-bottom: 22px; }
+    /* 5. About Facts */
+    .facts { display: grid; grid-template-columns: 1fr; gap: 12px; margin: 0 0 22px; }
     @media (min-width: 520px) { .facts { grid-template-columns: repeat(2, 1fr); } }
     @media (min-width: 860px) { .facts { grid-template-columns: repeat(4, 1fr); } }
-    .fact { padding: 12px 15px; border-radius: 12px; }
+    .fact { padding: 14px 16px; border-radius: 12px; }
     .fact dt { font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--p-muted); }
     .fact dd { margin: 4px 0 0; font-size: 13.5px; font-weight: 600; word-break: break-word; }
-    .album-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
-    @media (min-width: 680px) { .album-grid { grid-template-columns: repeat(4, 1fr); gap: 16px; } }
-    .album-item { position: relative; border-radius: 16px; overflow: hidden; border: 1px solid var(--p-line); background: var(--p-surface); aspect-ratio: 3 / 4; }
-    .album-item img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.45s ease; }
-    .album-item:hover img { transform: scale(1.05); }
-    .album-btn { width: 100%; height: 100%; padding: 0; border: none; background: none; cursor: pointer; display: block; }
-    .album-rm { position: absolute; top: 8px; right: 8px; width: 26px; height: 26px; border-radius: 50%; border: none; background: rgba(0,0,0,0.62); color: #fff; cursor: pointer; font-size: 14px; }
-    .album-ph { border-style: dashed; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; color: var(--p-muted); font-size: 12px; text-align: center; }
 
     /* 6. RSVP & Wishes */
     .rsvp-grid { display: grid; grid-template-columns: 1fr; gap: 20px; margin-bottom: 44px; }
@@ -177,29 +171,16 @@
     .ty-card { padding: 48px 28px; text-align: center; position: relative; border-radius: 26px; border: 1px solid var(--p-line-strong); }
     .ty-inner { position: absolute; inset: 12px; border: 1px solid var(--p-line); border-radius: 18px; pointer-events: none; }
     .ty-quote { margin: 0 auto; max-width: 560px; font-family: var(--font-serif); font-style: italic; font-size: clamp(20px, 3.2vw, 24px); line-height: 1.55; }
-    .ty-sig { margin: 6px 0 0; font-family: var(--font-serif); font-style: italic; font-size: 32px; font-weight: 700; }
+    .ty-sig { margin: 6px 0 0; font-family: var(--font-script); font-size: 40px; font-weight: 700; }
 
-    /* Modals, Drawer, Envelope */
+    /* Modals & Envelope */
     .modal-bg { position: fixed; inset: 0; z-index: 55; display: flex; align-items: center; justify-content: center; padding: 18px; background: rgba(0,0,0,0.68); backdrop-filter: blur(5px); }
     .modal-box { max-width: 440px; width: 100%; padding: 28px; border-radius: 24px; text-align: center; background: var(--p-surface-strong); border: 1px solid var(--p-line-strong); display: flex; flex-direction: column; gap: 16px; }
-    .env-modal { position: fixed; inset: 0; z-index: 50; display: flex; align-items: center; justify-content: center; padding: 24px; background: linear-gradient(155deg, #1b3154 0%, #0d1a30 60%, #070f1e 100%); color: #f8f3e8; transition: opacity 0.55s ease, transform 0.7s cubic-bezier(0.22, 1, 0.36, 1); }
+    .env-modal { position: fixed; inset: 0; z-index: 50; display: flex; align-items: center; justify-content: center; padding: 24px; background: linear-gradient(155deg, #272624 0%, #191918 60%, #111110 100%); color: #f7f4ee; transition: opacity 0.55s ease, transform 0.7s cubic-bezier(0.22, 1, 0.36, 1); }
     .env-modal.is-closed { opacity: 0; transform: scale(1.04); pointer-events: none; }
-    .wax-seal { width: 96px; height: 96px; border-radius: 50%; cursor: pointer; border: 1px solid rgba(255,244,214,0.58); color: #362206; background: radial-gradient(circle at 32% 28%, #f3d796 0%, #c89742 52%, #875e1c 88%, #634210 100%); box-shadow: 0 14px 30px rgba(0,0,0,0.45), inset 0 2px 5px rgba(255,245,215,0.48), inset 0 -3px 6px rgba(56,34,6,0.55); display: flex; align-items: center; justify-content: center; transition: transform 0.25s ease; }
+    .wax-seal { width: 96px; height: 96px; border-radius: 50%; cursor: pointer; border: 1px solid rgba(255,246,220,0.58); color: #2b210d; background: radial-gradient(circle at 32% 28%, #f3dfae 0%, #c9a65d 52%, #8a6b2d 88%, #634b1c 100%); box-shadow: 0 14px 30px rgba(0,0,0,0.5), inset 0 2px 5px rgba(255,248,224,0.45), inset 0 -3px 6px rgba(56,38,8,0.55); display: flex; align-items: center; justify-content: center; transition: transform 0.25s ease; }
     .wax-seal:hover { transform: scale(1.06); }
-    .wax-inner { width: 74px; height: 74px; border-radius: 50%; border: 1px solid rgba(68,42,6,0.45); display: flex; flex-direction: column; align-items: center; justify-content: center; }
-
-    .drawer-bg { position: fixed; inset: 0; z-index: 40; background: rgba(0,0,0,0.5); backdrop-filter: blur(4px); transition: opacity 0.25s ease; }
-    .drawer-bg.is-hidden { opacity: 0; pointer-events: none; }
-    .drawer { position: fixed; top: 0; right: 0; bottom: 0; z-index: 50; width: 100%; max-width: 360px; background: #fff; color: #1b1a17; border-left: 1px solid #e4e0d8; display: flex; flex-direction: column; box-shadow: -12px 0 40px rgba(0,0,0,0.28); transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1); }
-    .drawer.is-hidden { transform: translateX(100%); }
-    .drawer-head { padding: 16px 20px; border-bottom: 1px solid #e8e4dc; display: flex; justify-content: space-between; align-items: center; }
-    .drawer-body { flex: 1; overflow-y: auto; padding: 18px 20px; display: flex; flex-direction: column; gap: 12px; font-size: 12px; }
-    .drawer label span { display: block; color: #68635b; margin-bottom: 4px; font-weight: 500; }
-    .drawer input[type="text"], .drawer input[type="date"], .drawer input[type="url"], .drawer textarea { width: 100%; font-family: inherit; font-size: 12.5px; padding: 7px 10px; border-radius: 8px; border: 1px solid #dcd8cf; background: #f8f7f4; color: #1b1a17; }
-    .pal-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
-    .pal-btn { display: flex; align-items: center; gap: 6px; font-family: inherit; font-size: 11.5px; padding: 6px 8px; border-radius: 8px; border: 1px solid #dcd8cf; background: #f8f7f4; color: #1b1a17; cursor: pointer; }
-    .pal-btn.is-active { border-color: #0d1c34; box-shadow: 0 0 0 1px #0d1c34; }
-    .sw { width: 13px; height: 13px; border-radius: 50%; flex-shrink: 0; border: 1px solid rgba(0,0,0,0.16); }
+    .wax-inner { width: 74px; height: 74px; border-radius: 50%; border: 1px solid rgba(68,50,14,0.45); display: flex; flex-direction: column; align-items: center; justify-content: center; }
 
     .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.65s ease, transform 0.7s cubic-bezier(0.22, 1, 0.36, 1); }
     .reveal.is-visible { opacity: 1; transform: translateY(0); }
@@ -207,41 +188,41 @@
     #confetti-canvas { position: fixed; inset: 0; pointer-events: none; z-index: 55; }
     footer { border-top: 1px solid var(--p-line); padding: 32px 20px; text-align: center; position: relative; z-index: 2; }
     @media (prefers-reduced-motion: reduce) {
-      .marquee-l, .marquee-r { animation: none !important; }
+      .marquee-l, .marquee-r, .sparkle { animation: none !important; }
       .marquee-vp { overflow-x: auto; mask-image: none; -webkit-mask-image: none; }
       .reveal { opacity: 1 !important; transform: none !important; }
     }
   </style>
 </head>
-<body data-palette="navy">
+<body>
   <div class="paper-overlay"></div>
   <canvas id="confetti-canvas"></canvas>
 
   <svg width="0" height="0" style="position:absolute;" aria-hidden="true">
     <defs>
-      <linearGradient id="foil-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-        <stop offset="0%" style="stop-color:var(--p-foil-3);"/>
-        <stop offset="38%" style="stop-color:var(--p-foil-1);"/>
-        <stop offset="68%" style="stop-color:var(--p-foil-2);"/>
-        <stop offset="100%" style="stop-color:var(--p-foil-1);"/>
+      <linearGradient id="gold-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#9e8249"/>
+        <stop offset="38%" stop-color="#efe0b8"/>
+        <stop offset="68%" stop-color="#c9ae72"/>
+        <stop offset="100%" stop-color="#e8d4a2"/>
       </linearGradient>
     </defs>
   </svg>
 
   <!-- Envelope -->
-  <div id="envelope-modal" class="env-modal is-closed">
-    <svg viewBox="0 0 800 600" preserveAspectRatio="none" class="hero-frame" aria-hidden="true">
+  <div id="envelope-modal" class="env-modal is-closed" style="background: linear-gradient(155deg, #1b3154 0%, #0d1a30 60%, #070f1e 100%); color: #f8f3e8;">
+    <svg viewBox="0 0 800 600" preserveAspectRatio="none" style="position:absolute; inset:0; width:100%; height:100%; pointer-events:none;" aria-hidden="true">
       <polygon points="0,600 400,310 800,600" fill="rgba(255,255,255,0.025)" stroke="rgba(225,190,116,0.22)" stroke-width="1"/>
       <polygon points="0,0 400,305 0,600" fill="rgba(0,0,0,0.09)" stroke="rgba(225,190,116,0.16)" stroke-width="1"/>
       <polygon points="800,0 400,305 800,600" fill="rgba(0,0,0,0.13)" stroke="rgba(225,190,116,0.16)" stroke-width="1"/>
       <polygon points="0,0 800,0 400,295" fill="rgba(255,255,255,0.055)" stroke="rgba(225,190,116,0.45)" stroke-width="1.3"/>
     </svg>
     <div style="position:relative; z-index:2; text-align:center; display:flex; flex-direction:column; align-items:center;">
-      <p style="font-size:11px; letter-spacing:0.36em; text-transform:uppercase; opacity:0.75; margin:0 0 12px;">Thư mời trân trọng</p>
+      <p style="font-size:11px; letter-spacing:0.34em; text-transform:uppercase; opacity:0.75; margin:0 0 12px;">Thư mời trân trọng</p>
       <p id="env-recipient" style="font-family:var(--font-serif); font-size:36px; color:#f6e7c4; margin:0 0 38px;">Bạn thân mến</p>
       <button id="btn-open-envelope" class="wax-seal" type="button">
         <span class="wax-inner">
-          <span id="env-mono" style="font-family:var(--font-serif); font-size:22px; font-weight:700; line-height:1;">VQ</span>
+          <span style="font-family:var(--font-serif); font-size:22px; font-weight:700; line-height:1;">VQ</span>
           <span style="font-size:10px; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; margin-top:2px;">Mở</span>
         </span>
       </button>
@@ -249,52 +230,44 @@
     </div>
   </div>
 
-  <!-- Top Nav -->
+  <!-- Clean Guest Navigation (NO Edit Button) -->
   <header class="nav">
     <div class="wrap nav-inner">
       <a href="#hero" style="display:flex; align-items:center; gap:8px;">
-        <span id="nav-mono" class="foil-text" style="font-family:var(--font-serif); font-weight:700; font-size:18px; letter-spacing:0.18em;">VQ</span>
+        <span class="gold-text" style="font-family:var(--font-serif); font-weight:700; font-size:18px; letter-spacing:0.18em;">VQ</span>
         <span style="font-size:11px; letter-spacing:0.2em; text-transform:uppercase; color:var(--p-muted);">HCM-UTE</span>
       </a>
       <nav class="nav-links">
         <a href="#invitation">Lời mời</a>
         <a href="#details">Thời gian</a>
         <a href="#countdown">Đếm ngược</a>
-        <a href="#album">Album</a>
+        <a href="#about">Giới thiệu</a>
         <a href="#rsvp">Xác nhận</a>
         <a href="#contact">Cảm ơn</a>
       </nav>
-      <div style="display:flex; gap:8px;">
-        <button id="btn-show-envelope" class="btn" type="button">Phong bì</button>
-        <button id="btn-open-editor" class="btn btn-foil foil-bg" type="button">Chỉnh sửa</button>
-      </div>
+      <button id="btn-show-envelope" class="btn" type="button">Phong bì</button>
     </div>
   </header>
 
   <main>
-    <!-- 1. HERO -->
+    <!-- 1. HERO (Exact Reference Composition + Classic Serif Name, Clean Photo) -->
     <section id="hero" style="padding-top:40px;">
-      <div class="wrap">
+      <div class="wrap-md">
         <div class="lux-panel hero-card">
-          <svg class="hero-frame" viewBox="0 0 800 580" preserveAspectRatio="none" aria-hidden="true">
-            <rect x="16" y="16" width="768" height="548" rx="18" fill="none" stroke="url(#foil-grad)" stroke-opacity="0.34" stroke-width="1"/>
-            <path d="M 28 552 L 28 125 C 28 52, 160 28, 400 28 C 640 28, 772 52, 772 125 L 772 552 Z" fill="none" stroke="url(#foil-grad)" stroke-opacity="0.22" stroke-width="1"/>
-          </svg>
           <div class="hero-content">
-            <p id="hero-classof" class="kicker foil-text">LỄ TỐT NGHIỆP HCM-UTE · ĐỢT THÁNG 1, 2027</p>
-            <div class="photo-arch">
-              <div class="photo-arch-in">
-                <img id="hero-photo-img" alt="Ảnh chân dung Nguyễn Văn Quân" />
-                <span id="hero-mono-fb" class="foil-text hidden" style="font-family:var(--font-serif); font-size:48px; font-weight:700;">VQ</span>
+            <div class="hero-kicker-row">
+              <span class="hero-dbl-rule"><i></i><i></i></span>
+              <p id="hero-kicker" class="hero-kicker-txt">THÂN MỜI BẠN ĐẾN THAM DỰ</p>
+              <span class="hero-dbl-rule"><i></i><i></i></span>
+            </div>
+            <h1 class="hero-title-main">LỄ TỐT NGHIỆP</h1>
+            <p class="hero-name-sub gold-text">của Nguyễn Văn Quân</p>
+            <div class="photo-arch-hero">
+              <div class="photo-arch-hero-in">
+                <img src="quan-portrait.jpg" alt="Nguyễn Văn Quân" />
               </div>
             </div>
-            <p style="margin:4px 0 0; font-size:15px; color:var(--p-muted);">Trân trọng kính mời <strong id="hero-recipient" style="color:var(--p-ink);">Bạn thân mến</strong></p>
-            <div>
-              <h1 id="hero-name" class="hero-name">Nguyễn Văn Quân</h1>
-              <p id="hero-degree" class="hero-degree foil-text">Công nghệ kỹ thuật máy tính</p>
-              <p id="hero-school" style="margin:6px 0 0; font-size:13.5px; color:var(--p-muted);">Khoa Điện - Điện tử · Trường ĐH Sư phạm Kỹ thuật TP.HCM (HCM-UTE)</p>
-              <p id="hero-motto" style="margin:10px 0 0; font-family:var(--font-serif); font-style:italic; font-size:19px; color:var(--p-accent);">“Learning is how I feel alive.”</p>
-            </div>
+            <p class="hero-caption">CHỦ NHẬT 10.01.2027 · 09:30 · HCM-UTE</p>
           </div>
         </div>
         <p style="text-align:center; margin:20px 0 0; font-size:11px; letter-spacing:0.2em; text-transform:uppercase; color:var(--p-muted);">Lướt xuống ↓</p>
@@ -304,9 +277,9 @@
     <!-- 2. LỜI MỜI -->
     <section id="invitation" class="reveal">
       <div class="wrap-sm" style="text-align:center;">
-        <p class="kicker foil-text">Lời mời</p>
-        <div class="star-div"><span></span><svg width="10" height="10" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 0L7.8 4.2L12 6L7.8 7.8L6 12L4.2 7.8L0 6L4.2 4.2Z" fill="url(#foil-grad)"/></svg><span></span></div>
-        <p id="inv-text" class="inv-quote">Sau những năm tháng học tập và trưởng thành tại HCM-UTE, ngày lễ tốt nghiệp sắp tới là cột mốc thật đặc biệt đối với mình. Mình rất trân trọng kính mời bạn đến chung vui, chụp cùng nhau vài tấm ảnh kỷ niệm và lưu giữ khoảnh khắc ý nghĩa này.</p>
+        <p class="kicker gold-text">Lời mời</p>
+        <div class="star-div"><span></span><svg width="10" height="10" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 0L7.8 4.2L12 6L7.8 7.8L6 12L4.2 7.8L0 6L4.2 4.2Z" fill="url(#gold-grad)"/></svg><span></span></div>
+        <p class="inv-quote">Sau những năm tháng học tập và trưởng thành tại HCM-UTE, ngày lễ tốt nghiệp sắp tới là cột mốc thật đặc biệt đối với mình. Mình rất trân trọng kính mời bạn đến chung vui, chụp cùng nhau vài tấm ảnh kỷ niệm và lưu giữ khoảnh khắc ý nghĩa này.</p>
       </div>
     </section>
 
@@ -314,29 +287,29 @@
     <section id="details" class="reveal">
       <div class="wrap-md">
         <div class="sec-head">
-          <p class="kicker foil-text">Thời gian &amp; Địa điểm</p>
+          <p class="kicker gold-text">Thời gian &amp; Địa điểm</p>
           <h2 class="sec-title">Hẹn gặp bạn tại buổi lễ</h2>
         </div>
         <div class="lux-panel det-box">
           <div class="det-cols">
             <div class="det-col">
               <p class="det-lbl">Ngày</p>
-              <p id="det-weekday" style="margin:0 0 4px; font-size:12px; letter-spacing:0.14em; text-transform:uppercase; color:var(--p-accent);">Chủ Nhật</p>
-              <p id="det-date" class="det-big foil-text">10 · 01 · 2027</p>
+              <p style="margin:0 0 4px; font-size:12px; letter-spacing:0.14em; text-transform:uppercase; color:var(--p-accent);">Chủ Nhật</p>
+              <p class="det-big gold-text">10 · 01 · 2027</p>
             </div>
             <div class="det-col">
               <p class="det-lbl">Giờ</p>
-              <p id="det-time" class="det-big" style="font-size:24px;">Sẽ cập nhật sau</p>
-              <p class="det-sub">Theo lịch chuyên trang UTE</p>
+              <p class="det-big gold-text">09:30</p>
+              <p class="det-sub">Sáng Chủ Nhật</p>
             </div>
             <div class="det-col">
               <p class="det-lbl">Hội trường</p>
-              <p id="det-venue" class="det-big" style="font-size:24px;">Hội trường lớn, HCM-UTE</p>
+              <p class="det-big" style="font-size:24px;">Hội trường lớn, HCM-UTE</p>
               <p class="det-sub">01 Võ Văn Ngân, TP. Thủ Đức</p>
             </div>
           </div>
           <div class="det-actions">
-            <a href="https://www.google.com/maps/search/?api=1&query=Tr%C6%B0%E1%BB%9Dng+%C4%90%E1%BA%A1i+h%E1%BB%8Dc+S%C6%B0+ph%E1%BA%A1m+K%E1%BB%B9+thu%E1%BA%ADt+TP.HCM+H%E1%BB%99i+tr%C6%B0%E1%BB%9Dng+l%E1%BB%9Bn" target="_blank" rel="noopener noreferrer" class="btn btn-foil foil-bg" style="padding:10px 20px;">
+            <a href="https://www.google.com/maps/search/?api=1&query=Tr%C6%B0%E1%BB%9Dng+%C4%90%E1%BA%A1i+h%E1%BB%8Dc+S%C6%B0+ph%E1%BA%A1m+K%E1%BB%B9+thu%E1%BA%ADt+TP.HCM+H%E1%BB%99i+tr%C6%B0%E1%BB%9Dng+l%E1%BB%9Bn" target="_blank" rel="noopener noreferrer" class="btn btn-gold gold-bg" style="padding:10px 20px;">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
               Chỉ đường
             </a>
@@ -353,55 +326,41 @@
     <section id="countdown" class="reveal">
       <div class="wrap-sm">
         <div class="sec-head">
-          <p class="kicker foil-text">Đếm ngược</p>
+          <p class="kicker gold-text">Đếm ngược</p>
           <h2 class="sec-title">Cùng chờ đón khoảnh khắc ấy</h2>
         </div>
         <div class="cd-grid">
-          <div class="lux-panel cd-card"><p id="cd-days" class="cd-num foil-text">00</p><p class="cd-lbl">Ngày</p></div>
-          <div class="lux-panel cd-card"><p id="cd-hours" class="cd-num foil-text">00</p><p class="cd-lbl">Giờ</p></div>
-          <div class="lux-panel cd-card"><p id="cd-mins" class="cd-num foil-text">00</p><p class="cd-lbl">Phút</p></div>
-          <div class="lux-panel cd-card"><p id="cd-secs" class="cd-num foil-text">00</p><p class="cd-lbl">Giây</p></div>
+          <div class="lux-panel cd-card"><p id="cd-days" class="cd-num gold-text">00</p><p class="cd-lbl">Ngày</p></div>
+          <div class="lux-panel cd-card"><p id="cd-hours" class="cd-num gold-text">00</p><p class="cd-lbl">Giờ</p></div>
+          <div class="lux-panel cd-card"><p id="cd-mins" class="cd-num gold-text">00</p><p class="cd-lbl">Phút</p></div>
+          <div class="lux-panel cd-card"><p id="cd-secs" class="cd-num gold-text">00</p><p class="cd-lbl">Giây</p></div>
         </div>
-        <p id="cd-note" style="text-align:center; font-size:12px; color:var(--p-muted); margin:14px 0 0;">Tính đến ngày 10/01/2027 (giờ lễ chi tiết sẽ cập nhật sau)</p>
+        <p id="cd-note" style="text-align:center; font-size:12px; color:var(--p-muted); margin:14px 0 0;">Tính đến 09:30 sáng Chủ Nhật, 10/01/2027</p>
       </div>
     </section>
 
-    <!-- 5. HÀNH TRÌNH / ALBUM -->
-    <section id="album" class="reveal">
+    <!-- 5. GIỚI THIỆU (No Album, No Milestones) -->
+    <section id="about" class="reveal">
       <div class="wrap">
         <div class="sec-head">
-          <p class="kicker foil-text">Hành trình &amp; Album</p>
-          <h2 class="sec-title">Đôi nét về mình &amp; Kỷ niệm</h2>
+          <p class="kicker gold-text">Giới thiệu</p>
+          <h2 class="sec-title">Đôi nét về mình</h2>
         </div>
         <dl class="facts">
-          <div class="lux-panel fact"><dt>Họ tên · Ngày sinh</dt><dd id="fact-name">Nguyễn Văn Quân · 10/09/2004</dd></div>
-          <div class="lux-panel fact"><dt>Chuyên ngành</dt><dd id="fact-degree">Công nghệ kỹ thuật máy tính</dd></div>
-          <div class="lux-panel fact"><dt>MSSV · Khoa</dt><dd id="fact-achievement" style="font-variant-numeric:tabular-nums;">22119220 · Điện - Điện tử</dd></div>
-          <div class="lux-panel fact"><dt>Email</dt><dd id="fact-contact" style="color:var(--p-accent); font-size:12.5px;">22119220@student.hcmute.edu.vn</dd></div>
+          <div class="lux-panel fact"><dt>Họ tên · Ngày sinh</dt><dd>Nguyễn Văn Quân · 10/09/2004</dd></div>
+          <div class="lux-panel fact"><dt>Chuyên ngành</dt><dd>Công nghệ kỹ thuật máy tính</dd></div>
+          <div class="lux-panel fact"><dt>MSSV · Khoa</dt><dd style="font-variant-numeric:tabular-nums;">22119220 · Điện - Điện tử</dd></div>
+          <div class="lux-panel fact"><dt>Email</dt><dd style="color:var(--p-accent); font-size:12.5px;">22119220@student.hcmute.edu.vn</dd></div>
         </dl>
-        <p id="about-bio" style="margin:0 auto 28px; max-width:640px; text-align:center; font-size:14.5px; line-height:1.7; color:var(--p-muted);">Với tinh thần “Learning is how I feel alive.”, hành trình tại Khoa Điện - Điện tử (HCM-UTE) là quãng thời gian giúp mình trưởng thành từng ngày qua từng bài học, từng lần thử sức và sự đồng hành quý giá của gia đình, thầy cô và bạn bè.</p>
-        <div id="album-grid" class="album-grid"></div>
-        <div style="text-align:center; margin-top:18px;">
-          <label class="btn" style="border-color:var(--p-line-strong); background:var(--p-chip);">
-            + Thêm ảnh kỷ niệm vào album
-            <input id="in-album-add" type="file" accept="image/*" multiple class="hidden"/>
-          </label>
-        </div>
+        <p style="margin:0 auto; max-width:640px; text-align:center; font-size:14.5px; line-height:1.7; color:var(--p-muted);">Với tinh thần “Learning is how I feel alive.”, hành trình tại Khoa Điện - Điện tử (HCM-UTE) là quãng thời gian giúp mình trưởng thành từng ngày qua từng bài học, từng lần thử sức và sự đồng hành quý giá của gia đình, thầy cô và bạn bè.</p>
       </div>
     </section>
-
-    <div id="lightbox-modal" class="modal-bg hidden">
-      <div style="max-width:520px; width:100%; text-align:center; display:flex; flex-direction:column; gap:14px; align-items:center;">
-        <img id="lightbox-img" alt="Xem ảnh album" style="max-height:76vh; max-width:100%; border-radius:16px; border:1px solid var(--p-line-strong);"/>
-        <button id="btn-close-lightbox" type="button" class="btn btn-foil foil-bg" style="padding:9px 22px;">Đóng ảnh</button>
-      </div>
-    </div>
 
     <!-- 6. XÁC NHẬN THAM DỰ & LỜI CHÚC CHẠY NGANG -->
     <section id="rsvp" class="reveal">
       <div class="wrap">
         <div class="sec-head">
-          <p class="kicker foil-text">Xác nhận tham dự &amp; Lời chúc</p>
+          <p class="kicker gold-text">Xác nhận tham dự &amp; Lời chúc</p>
           <h2 class="sec-title">Sự hiện diện &amp; Lời chúc của bạn</h2>
         </div>
         <div class="rsvp-grid">
@@ -417,7 +376,7 @@
               </div>
               <input id="rsvp-name" class="lux-input" type="text" placeholder="Tên khách mời"/>
               <input id="rsvp-count" class="lux-input" type="number" min="1" max="10" value="1" placeholder="Số người"/>
-              <button type="submit" class="btn btn-foil foil-bg" style="padding:10px;">Xác nhận tham dự</button>
+              <button type="submit" class="btn btn-gold gold-bg" style="padding:10px;">Xác nhận tham dự</button>
               <p id="rsvp-status" style="margin:0; font-size:12px; text-align:center; color:var(--p-accent); min-height:16px;"></p>
             </form>
           </div>
@@ -441,7 +400,7 @@
             <textarea id="wish-text" class="lux-input" rows="2" required placeholder="Viết lời chúc mừng tốt nghiệp dành cho Quân..."></textarea>
             <div style="display:flex; justify-content:space-between; align-items:center; gap:10px;">
               <span id="wish-feedback" style="font-size:12px; color:var(--p-accent);"></span>
-              <button type="submit" class="btn btn-foil foil-bg" style="padding:10px 18px;">Đăng lời chúc</button>
+              <button type="submit" class="btn btn-gold gold-bg" style="padding:10px 18px;">Đăng lời chúc</button>
             </div>
           </form>
         </div>
@@ -467,13 +426,13 @@
 
       <div id="wish-modal" class="modal-bg hidden">
         <div class="modal-box">
-          <p class="kicker foil-text">Lời chúc</p>
+          <p class="kicker gold-text">Lời chúc</p>
           <p id="wish-modal-text" class="ty-quote" style="font-size:21px;"></p>
           <div class="wish-foot">
             <span id="wish-modal-name" style="font-weight:600; color:var(--p-accent); font-size:14px;"></span>
             <span id="wish-modal-rel" class="wish-rel"></span>
           </div>
-          <button id="btn-close-wish-modal" type="button" class="btn btn-foil foil-bg" style="align-self:center; padding:9px 22px;">Đóng &amp; tiếp tục</button>
+          <button id="btn-close-wish-modal" type="button" class="btn btn-gold gold-bg" style="align-self:center; padding:9px 22px;">Đóng &amp; tiếp tục</button>
         </div>
       </div>
     </section>
@@ -483,13 +442,13 @@
       <div class="wrap-sm">
         <div class="lux-panel ty-card">
           <div class="ty-inner"></div>
-          <p class="kicker foil-text">Cảm ơn &amp; Liên hệ</p>
-          <h2 class="sec-title" style="margin-bottom:16px;">Cảm ơn <span id="ty-recipient" class="foil-text">Bạn thân mến</span></h2>
-          <p id="ty-body" class="ty-quote">“Cảm ơn bạn đã luôn hiện diện, lắng nghe, sẻ chia và trở thành một phần thật đẹp trong thanh xuân của mình. Mỗi lời động viên dù nhỏ bé cũng đã tiếp thêm rất nhiều sức mạnh để mình đi đến ngày hôm nay.”</p>
+          <p class="kicker gold-text">Cảm ơn &amp; Liên hệ</p>
+          <h2 class="sec-title" style="margin-bottom:16px;">Cảm ơn <span id="ty-recipient" class="gold-text">Bạn thân mến</span></h2>
+          <p class="ty-quote">“Cảm ơn bạn đã luôn hiện diện, lắng nghe, sẻ chia và trở thành một phần thật đẹp trong thanh xuân của mình. Mỗi lời động viên dù nhỏ bé cũng đã tiếp thêm rất nhiều sức mạnh để mình đi đến ngày hôm nay.”</p>
           <p style="margin:24px 0 0; font-size:11px; text-transform:uppercase; letter-spacing:0.22em; color:var(--p-muted);">Trân trọng &amp; yêu mến,</p>
-          <p id="ty-signature" class="ty-sig foil-text">Văn Quân</p>
+          <p class="ty-sig gold-text">Văn Quân</p>
           <div style="margin-top:22px; padding-top:18px; border-top:1px solid var(--p-line); display:flex; flex-direction:column; align-items:center; gap:12px;">
-            <a id="contact-email-link" href="mailto:22119220@student.hcmute.edu.vn" style="font-size:13.5px; color:var(--p-accent); font-weight:500;">22119220@student.hcmute.edu.vn</a>
+            <a href="mailto:22119220@student.hcmute.edu.vn" style="font-size:13.5px; color:var(--p-accent); font-weight:500;">22119220@student.hcmute.edu.vn</a>
             <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:8px;">
               <button id="btn-copy-address" class="btn" type="button">Copy địa chỉ</button>
               <button id="btn-copy-link-msg" class="btn" type="button">Copy lời mời Zalo</button>
@@ -501,87 +460,27 @@
   </main>
 
   <footer>
-    <p id="footer-mono" class="foil-text" style="margin:0; font-family:var(--font-serif); font-size:22px; font-weight:700; letter-spacing:0.28em;">V·Q</p>
-    <p id="footer-line" style="margin:6px 0 0; font-size:12px; color:var(--p-muted);">Lễ tốt nghiệp HCM-UTE · Đợt tháng 1, năm 2027</p>
+    <p class="gold-text" style="margin:0; font-family:var(--font-serif); font-size:22px; font-weight:700; letter-spacing:0.28em;">V·Q</p>
+    <p style="margin:6px 0 0; font-size:12px; color:var(--p-muted);">Lễ tốt nghiệp HCM-UTE · Đợt tháng 1, năm 2027</p>
   </footer>
-
-  <!-- Editor Drawer -->
-  <div id="drawer-backdrop" class="drawer-bg is-hidden"></div>
-  <aside id="editor-drawer" class="drawer is-hidden">
-    <div class="drawer-head">
-      <div><h2 style="margin:0; font-size:14px;">Chỉnh sửa thiệp mời</h2><p style="margin:2px 0 0; font-size:11.5px; color:#68635b;">Tự động lưu trên trình duyệt của bạn</p></div>
-      <button id="btn-close-editor" type="button" style="border:1px solid #dcd8cf; background:#f8f7f4; border-radius:8px; padding:5px 10px; font-size:12px; cursor:pointer;">Đóng</button>
-    </div>
-    <div class="drawer-body">
-      <div>
-        <span style="display:block; color:#68635b; margin-bottom:6px; font-weight:500;">Bảng màu</span>
-        <div class="pal-grid">
-          <button type="button" data-set-palette="navy" class="pal-btn"><span class="sw" style="background:linear-gradient(135deg,#0d1c34 50%,#e6c67e 50%);"></span>Navy</button>
-          <button type="button" data-set-palette="ivory" class="pal-btn"><span class="sw" style="background:linear-gradient(135deg,#faf5eb 50%,#9b6c2c 50%);"></span>Ngà</button>
-          <button type="button" data-set-palette="emerald" class="pal-btn"><span class="sw" style="background:linear-gradient(135deg,#0f2c23 50%,#e0bf7a 50%);"></span>Rêu</button>
-          <button type="button" data-set-palette="burgundy" class="pal-btn"><span class="sw" style="background:linear-gradient(135deg,#3a121c 50%,#e7bfa7 50%);"></span>Rượu</button>
-          <button type="button" data-set-palette="noir" class="pal-btn"><span class="sw" style="background:linear-gradient(135deg,#16171b 50%,#d4d8e0 50%);"></span>Đen</button>
-        </div>
-      </div>
-      <div>
-        <div style="display:flex; justify-content:space-between; margin-bottom:4px;">
-          <span style="color:#68635b; font-weight:500;">Ảnh chân dung Hero</span>
-          <button id="btn-clear-photo" type="button" style="border:none; background:none; color:#b42318; font-size:11.5px; cursor:pointer; padding:0;">Xóa</button>
-        </div>
-        <label style="display:block; text-align:center; padding:8px; border:1px dashed #ccc7bd; border-radius:8px; background:#f8f7f4; color:#68635b; cursor:pointer;">
-          <span id="drawer-photo-lbl">Đổi ảnh chân dung khác</span>
-          <input id="in-photo" type="file" accept="image/*" class="hidden"/>
-        </label>
-      </div>
-      <div class="row-2">
-        <label><span>Chữ lồng</span><input id="ed-mono" type="text" maxlength="3" style="text-transform:uppercase;"/></label>
-        <label><span>Tên khách mời</span><input id="ed-recipient" type="text"/></label>
-      </div>
-      <label><span>Họ và tên</span><input id="ed-name" type="text"/></label>
-      <label><span>Chuyên ngành</span><input id="ed-degree" type="text"/></label>
-      <label><span>Trường học</span><input id="ed-school" type="text"/></label>
-      <label><span>MSSV · Khoa</span><input id="ed-achievement" type="text"/></label>
-      <label><span>Câu nói tâm đắc</span><input id="ed-motto" type="text"/></label>
-      <div class="row-2">
-        <label><span>Ngày tổ chức</span><input id="ed-date" type="date"/></label>
-        <label><span>Giờ tổ chức</span><input id="ed-time" type="text"/></label>
-      </div>
-      <label><span>Địa điểm</span><input id="ed-venue" type="text"/></label>
-      <label><span>Email / SĐT liên hệ</span><input id="ed-contact" type="text"/></label>
-      <label><span>Lời mời (2–3 câu)</span><textarea id="ed-invitation" rows="3"></textarea></label>
-      <label><span>Giới thiệu ngắn</span><textarea id="ed-bio" rows="2"></textarea></label>
-      <label><span>Lời cảm ơn</span><textarea id="ed-thankyou" rows="3"></textarea></label>
-      <label><span>Chữ ký</span><input id="ed-signature" type="text"/></label>
-      <div style="padding-top:10px; border-top:1px solid #e8e4dc; display:flex; flex-direction:column; gap:6px;">
-        <span style="color:#68635b; font-weight:500;">Đồng bộ lời chúc &amp; RSVP (Google Sheets)</span>
-        <input id="ed-apiurl" type="url" placeholder="https://script.google.com/macros/s/.../exec"/>
-        <button id="btn-test-sync" type="button" style="border:1px solid #dcd8cf; background:#f8f7f4; color:#1b1a17; border-radius:8px; padding:7px 10px; font-size:12px; font-weight:500; cursor:pointer;">Kiểm tra &amp; đồng bộ ngay</button>
-      </div>
-      <div style="padding-top:10px; border-top:1px solid #e8e4dc; display:flex; justify-content:space-between;">
-        <button id="btn-reset-all" type="button" style="border:none; background:none; color:#b42318; cursor:pointer; padding:0;">Đặt lại mặc định</button>
-        <span style="color:#68635b;">Tự động lưu</span>
-      </div>
-    </div>
-  </aside>
 
   <div id="toast" class="toast"></div>
 
   <script>
     (function () {
-      const STORAGE_KEY = 'grad-invite-studio-v6';
-      const WISHES_KEY = 'grad-invite-wishes-v4';
-      const ALBUM_KEY = 'grad-invite-album-v1';
-      const WEEKDAYS_VI = ['Chủ Nhật', 'Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy'];
-      const DEFAULT_DATA = {
-        palette: 'navy', mono: 'VQ', recipient: 'Bạn thân mến', name: 'Nguyễn Văn Quân', dob: '10/09/2004',
-        degree: 'Công nghệ kỹ thuật máy tính', school: 'Khoa Điện - Điện tử · Trường ĐH Sư phạm Kỹ thuật TP.HCM (HCM-UTE)',
-        achievement: '22119220 · Điện - Điện tử', motto: 'Learning is how I feel alive.',
-        date: '2027-01-10', time: 'Sẽ cập nhật sau', venue: 'Hội trường lớn, HCM-UTE', contact: '22119220@student.hcmute.edu.vn',
-        invitation: 'Sau những năm tháng học tập và trưởng thành tại HCM-UTE, ngày lễ tốt nghiệp sắp tới là cột mốc thật đặc biệt đối với mình. Mình rất trân trọng kính mời bạn đến chung vui, chụp cùng nhau vài tấm ảnh kỷ niệm và lưu giữ khoảnh khắc ý nghĩa này.',
-        bio: 'Với tinh thần “Learning is how I feel alive.”, hành trình tại Khoa Điện - Điện tử (HCM-UTE) là quãng thời gian giúp mình trưởng thành từng ngày qua từng bài học, từng lần thử sức và sự đồng hành quý giá của gia đình, thầy cô và bạn bè.',
-        thankyou: 'Cảm ơn bạn đã luôn hiện diện, lắng nghe, sẻ chia và trở thành một phần thật đẹp trong thanh xuân của mình. Mỗi lời động viên dù nhỏ bé cũng đã tiếp thêm rất nhiều sức mạnh để mình đi đến ngày hôm nay.',
-        signature: 'Văn Quân', apiUrl: 'https://script.google.com/macros/s/AKfycbw86qmnFACMeblTX-iyrAiK5KMh35lL0zVpbLjyb7R37D0GtLXzsYgNB15jUgYsFSmF/exec', photo: 'quan-portrait.jpg'
+      // Cấu hình đồng bộ Google Sheets (dán link Web App .../exec vào apiUrl khi đã triển khai)
+      const CONFIG = {
+        apiUrl: '',
+        name: 'Nguyễn Văn Quân',
+        degree: 'Công nghệ kỹ thuật máy tính',
+        school: 'HCM-UTE',
+        time: '09:30',
+        venue: 'Hội trường lớn, HCM-UTE',
+        address: 'Hội trường lớn, HCM-UTE, 01 Võ Văn Ngân, TP. Thủ Đức, TP.HCM',
+        email: '22119220@student.hcmute.edu.vn'
       };
+
+      const WISHES_KEY = 'grad-invite-wishes-v4';
       const DEFAULT_WISHES = [
         { name: 'Thảo Vy', rel: 'Bạn thân', text: 'Chúc mừng Quân tốt nghiệp rạng rỡ! Chặng đường mới chúc bạn luôn vững vàng, hạnh phúc và gặp nhiều cơ hội tốt đẹp.' },
         { name: 'Gia đình', rel: 'Gia đình', text: 'Tự hào về Quân rất nhiều! Chúc con bước sang chặng đường mới thật bình an, mạnh khỏe và gặt hái thật nhiều thành công.' },
@@ -593,32 +492,35 @@
         { name: 'Cô Mai', rel: 'Khách mời', text: 'Chúc cháu một khởi đầu thật suôn sẻ, luôn bản lĩnh trước thử thách và giữ mãi tinh thần ham học hỏi này.' }
       ];
 
-      let data = { ...DEFAULT_DATA };
-      try { const s = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null'); if (s) data = { ...DEFAULT_DATA, ...s }; } catch {}
-      try { const to = new URLSearchParams(window.location.search).get('to'); if (to && to.trim()) data.recipient = to.trim(); } catch {}
+      let recipient = 'Bạn thân mến';
+      let hasCustomGuest = false;
+      try {
+        const to = new URLSearchParams(window.location.search).get('to');
+        if (to && to.trim()) { recipient = to.trim(); hasCustomGuest = true; }
+      } catch {}
+
       let wishes = DEFAULT_WISHES.slice();
-      try { const sw = JSON.parse(localStorage.getItem(WISHES_KEY) || 'null'); if (Array.isArray(sw) && sw.length) wishes = sw; } catch {}
-      let extraAlbum = [];
-      try { const sa = JSON.parse(localStorage.getItem(ALBUM_KEY) || 'null'); if (Array.isArray(sa)) extraAlbum = sa; } catch {}
+      try {
+        const sw = JSON.parse(localStorage.getItem(WISHES_KEY) || 'null');
+        if (Array.isArray(sw) && sw.length) wishes = sw;
+      } catch {}
 
       const $ = (id) => document.getElementById(id);
       let toastTimer = null;
       function toast(m) { const el = $('toast'); el.textContent = m; el.style.opacity = '1'; clearTimeout(toastTimer); toastTimer = setTimeout(() => { el.style.opacity = '0'; }, 3000); }
-      function save() { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(data)); } catch {} }
       function esc(s) { return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
-      function parseDate(iso) {
-        const [y,m,d] = (iso || '2027-01-10').split('-').map(Number);
-        const obj = new Date(y, m - 1, d);
-        const dd = String(obj.getDate()).padStart(2,'0'), mm = String(obj.getMonth()+1).padStart(2,'0'), yyyy = String(obj.getFullYear());
-        return { weekday: WEEKDAYS_VI[obj.getDay()], dd, mm, yyyy, dotted: `${dd} · ${mm} · ${yyyy}`, slash: `${dd}/${mm}/${yyyy}`, obj };
-      }
 
+      $('env-recipient').textContent = recipient;
+      $('ty-recipient').textContent = recipient;
+      if (hasCustomGuest) $('hero-kicker').textContent = `THÂN MỜI ${recipient.toUpperCase()} ĐẾN THAM DỰ`;
+
+      // Live Countdown
+      const targetTime = new Date(2027, 0, 10, 9, 30, 0).getTime();
       function updateCountdown() {
-        const dt = parseDate(data.date);
-        let diff = new Date(dt.obj.getFullYear(), dt.obj.getMonth(), dt.obj.getDate(), 8, 0, 0).getTime() - Date.now();
+        let diff = targetTime - Date.now();
         if (diff <= 0) {
           ['cd-days','cd-hours','cd-mins','cd-secs'].forEach((id) => { $(id).textContent = '00'; });
-          $('cd-note').textContent = `Chúc mừng ngày lễ tốt nghiệp · ${dt.weekday}, ${dt.slash}`;
+          $('cd-note').textContent = 'Chúc mừng ngày lễ tốt nghiệp · Chủ Nhật, 10/01/2027';
           return;
         }
         const days = Math.floor(diff / 86400000); diff %= 86400000;
@@ -629,42 +531,11 @@
         $('cd-hours').textContent = String(hrs).padStart(2,'0');
         $('cd-mins').textContent = String(mins).padStart(2,'0');
         $('cd-secs').textContent = String(secs).padStart(2,'0');
-        $('cd-note').textContent = `Tính đến ngày ${dt.slash} (giờ lễ chi tiết sẽ cập nhật sau)`;
       }
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
 
-      function renderAlbum() {
-        const grid = $('album-grid');
-        const all = [];
-        if (data.photo) all.push({ src: data.photo, label: data.name, rm: false });
-        extraAlbum.forEach((src, i) => all.push({ src, label: `Kỷ niệm ${i+1}`, rm: true, i }));
-        let html = all.map((it) => `
-          <div class="album-item">
-            <button type="button" data-lb-src="${esc(it.src)}" class="album-btn"><img src="${esc(it.src)}" alt="${esc(it.label)}"/></button>
-            ${it.rm ? `<button type="button" data-rm-album="${it.i}" class="album-rm" title="Xóa">×</button>` : ''}
-          </div>
-        `).join('');
-        for (let k = 0; k < Math.max(0, 4 - all.length); k++) {
-          html += `<div class="album-item album-ph"><span>Ảnh kỷ niệm</span></div>`;
-        }
-        grid.innerHTML = html;
-      }
-      $('album-grid').addEventListener('click', (e) => {
-        const rm = e.target.closest('[data-rm-album]');
-        if (rm) { extraAlbum.splice(Number(rm.dataset.rmAlbum), 1); try { localStorage.setItem(ALBUM_KEY, JSON.stringify(extraAlbum)); } catch {} renderAlbum(); return; }
-        const lb = e.target.closest('[data-lb-src]');
-        if (lb) { $('lightbox-img').src = lb.dataset.lbSrc; $('lightbox-modal').classList.remove('hidden'); }
-      });
-      $('btn-close-lightbox').addEventListener('click', () => $('lightbox-modal').classList.add('hidden'));
-      $('lightbox-modal').addEventListener('click', (e) => { if (e.target === $('lightbox-modal')) $('lightbox-modal').classList.add('hidden'); });
-      $('in-album-add').addEventListener('change', (e) => {
-        Array.from(e.target.files || []).slice(0, 6).forEach((f) => {
-          const r = new FileReader();
-          r.onload = (ev) => { extraAlbum.push(ev.target.result); try { localStorage.setItem(ALBUM_KEY, JSON.stringify(extraAlbum)); } catch {} renderAlbum(); };
-          r.readAsDataURL(f);
-        });
-        e.target.value = ''; toast('Đã thêm ảnh kỷ niệm vào album.');
-      });
-
+      // Marquee
       let marqueePaused = false;
       function setMarqueePaused(p) {
         marqueePaused = p;
@@ -675,7 +546,7 @@
       }
       $('btn-toggle-marquee').addEventListener('click', () => setMarqueePaused(!marqueePaused));
       function renderCard(w, i) {
-        const badge = w.isNew ? `<span class="wish-new foil-bg">Mới</span>` : '';
+        const badge = w.isNew ? `<span class="wish-new gold-bg">Mới</span>` : '';
         return `<button type="button" data-wish-idx="${i}" class="lux-panel wish-card"><p class="wish-txt">“${esc(w.text)}”</p><div class="wish-foot"><span style="font-weight:600; color:var(--p-accent); display:flex; align-items:center; gap:6px;">${esc(w.name)} ${badge}</span><span class="wish-rel">${esc(w.rel)}</span></div></button>`;
       }
       function renderMarquee() {
@@ -695,43 +566,18 @@
       $('marquee-container').addEventListener('click', (e) => { const b = e.target.closest('[data-wish-idx]'); if (b) openWishModal(wishes[Number(b.dataset.wishIdx)]); });
       $('btn-close-wish-modal').addEventListener('click', closeWishModal);
       $('wish-modal').addEventListener('click', (e) => { if (e.target === $('wish-modal')) closeWishModal(); });
-      document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { if (!$('wish-modal').classList.contains('hidden')) closeWishModal(); $('lightbox-modal').classList.add('hidden'); } });
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !$('wish-modal').classList.contains('hidden')) closeWishModal(); });
       window.addEventListener('storage', (e) => { if (e.key === WISHES_KEY && e.newValue) { try { const p = JSON.parse(e.newValue); if (Array.isArray(p) && p.length) { wishes = p; renderMarquee(); toast('Có lời chúc mới!'); } } catch {} } });
 
-      function render() {
-        document.body.dataset.palette = data.palette;
-        const dt = parseDate(data.date), mono = (data.mono.trim() || 'VQ').toUpperCase();
-        $('nav-mono').textContent = mono; $('env-mono').textContent = mono; $('hero-mono-fb').textContent = mono; $('footer-mono').textContent = mono.split('').join('·');
-        $('env-recipient').textContent = data.recipient;
-        $('hero-classof').textContent = `LỄ TỐT NGHIỆP HCM-UTE · ĐỢT THÁNG ${dt.mm.replace(/^0/,'')}, ${dt.yyyy}`;
-        $('hero-recipient').textContent = data.recipient; $('hero-name').textContent = data.name; $('hero-degree').textContent = data.degree;
-        $('hero-school').textContent = data.school; $('hero-motto').textContent = data.motto ? `“${data.motto.replace(/^["“]|["”]$/g,'')}”` : '';
-        $('inv-text').textContent = data.invitation;
-        $('det-weekday').textContent = dt.weekday; $('det-date').textContent = dt.dotted; $('det-time').textContent = data.time; $('det-venue').textContent = data.venue;
-        $('fact-name').textContent = data.dob ? `${data.name} · ${data.dob}` : data.name; $('fact-degree').textContent = data.degree;
-        $('fact-achievement').textContent = data.achievement; $('fact-contact').textContent = data.contact; $('about-bio').textContent = data.bio;
-        $('ty-recipient').textContent = data.recipient; $('ty-body').textContent = `“${data.thankyou.replace(/^["“]|["”]$/g,'')}”`; $('ty-signature').textContent = data.signature;
-        $('contact-email-link').textContent = data.contact;
-        $('contact-email-link').href = data.contact.includes('@') ? `mailto:${data.contact}` : `tel:${data.contact.replace(/\s+/g,'')}`;
-        $('footer-line').textContent = `Lễ tốt nghiệp HCM-UTE · Đợt tháng ${dt.mm.replace(/^0/,'')}, năm ${dt.yyyy}`;
-        const hasP = Boolean(data.photo);
-        $('hero-photo-img').classList.toggle('hidden', !hasP); $('hero-mono-fb').classList.toggle('hidden', hasP);
-        $('btn-clear-photo').classList.toggle('hidden', !hasP);
-        $('drawer-photo-lbl').textContent = hasP ? 'Đổi ảnh chân dung khác' : 'Chọn ảnh từ máy (JPG/PNG)';
-        if (hasP) $('hero-photo-img').src = data.photo;
-        document.querySelectorAll('.pal-btn').forEach((b) => b.classList.toggle('is-active', b.dataset.setPalette === data.palette));
-        updateCountdown(); renderAlbum();
-      }
-
+      // Google Sheets Sync
       function updateSyncBadge(mode, label) {
         const dot = $('sync-dot'), txt = $('sync-text'); if (!dot || !txt) return;
         dot.style.background = { live:'#22c55e', loading:'#f59e0b', error:'#ef4444', local:'#9ca3af' }[mode] || '#9ca3af';
         txt.textContent = label;
       }
       async function fetchRemoteWishes(silent) {
-        const url = (data.apiUrl || '').trim();
+        const url = (CONFIG.apiUrl || '').trim();
         if (!url) { updateSyncBadge('local', 'Lưu trên trình duyệt'); return; }
-        if (!silent) updateSyncBadge('loading', 'Đang đồng bộ...');
         try {
           const sep = url.includes('?') ? '&' : '?';
           const res = await fetch(`${url}${sep}action=wishes&t=${Date.now()}`, { method: 'GET' });
@@ -745,37 +591,16 @@
               if (silent && json.wishes.length > prevCount) toast('Có lời chúc mới vừa được đăng!');
             }
             updateSyncBadge('live', 'Đồng bộ trực tuyến');
-            if (!silent) toast('Đã đồng bộ lời chúc từ Google Sheets!');
-          } else throw new Error('bad');
-        } catch {
-          updateSyncBadge('error', 'Chưa kết nối được Sheet');
-          if (!silent) toast('Không kết nối được link Apps Script — hãy kiểm tra quyền Anyone.');
-        }
+          }
+        } catch { updateSyncBadge('error', 'Chưa kết nối được Sheet'); }
       }
-      $('btn-test-sync').addEventListener('click', () => {
-        data.apiUrl = $('ed-apiurl').value.trim(); save();
-        if (!data.apiUrl) { updateSyncBadge('local', 'Lưu trên trình duyệt'); toast('Chưa nhập URL Google Apps Script.'); return; }
-        fetchRemoteWishes(false);
-      });
 
-      const map = { mono:'ed-mono', recipient:'ed-recipient', name:'ed-name', degree:'ed-degree', school:'ed-school', achievement:'ed-achievement', motto:'ed-motto', date:'ed-date', time:'ed-time', venue:'ed-venue', contact:'ed-contact', invitation:'ed-invitation', bio:'ed-bio', thankyou:'ed-thankyou', signature:'ed-signature', apiUrl:'ed-apiurl' };
-      function fill() { Object.entries(map).forEach(([k,id]) => { $(id).value = data[k] || ''; }); }
-      Object.entries(map).forEach(([k,id]) => { $(id).addEventListener('input', (e) => { data[k] = e.target.value; save(); render(); }); });
-      document.querySelectorAll('.pal-btn').forEach((b) => b.addEventListener('click', () => { data.palette = b.dataset.setPalette; save(); render(); }));
-      $('in-photo').addEventListener('change', (e) => { const f = e.target.files[0]; if (!f) return; const r = new FileReader(); r.onload = (ev) => { data.photo = ev.target.result; save(); render(); toast('Đã cập nhật ảnh.'); }; r.readAsDataURL(f); });
-      $('btn-clear-photo').addEventListener('click', () => { data.photo = ''; $('in-photo').value = ''; save(); render(); toast('Đã xóa ảnh.'); });
-      $('btn-reset-all').addEventListener('click', () => { data = { ...DEFAULT_DATA }; wishes = DEFAULT_WISHES.slice(); extraAlbum = []; try { localStorage.removeItem(STORAGE_KEY); localStorage.removeItem(WISHES_KEY); localStorage.removeItem(ALBUM_KEY); } catch {} fill(); render(); renderMarquee(); toast('Đã đặt lại mặc định.'); });
-
-      const tog = (o) => { $('drawer-backdrop').classList.toggle('is-hidden', !o); $('editor-drawer').classList.toggle('is-hidden', !o); };
-      $('btn-open-editor').addEventListener('click', () => tog(true));
-      $('btn-close-editor').addEventListener('click', () => tog(false));
-      $('drawer-backdrop').addEventListener('click', () => tog(false));
-
+      // Confetti
       const cCv = $('confetti-canvas'), cCtx = cCv.getContext('2d'); let anim = null;
       function confetti() {
         cCv.width = window.innerWidth; cCv.height = window.innerHeight;
-        const cols = ['#f5dfb0','#d3aa5c','#ffffff','#e7bfa7','#c5cad4'];
-        const ps = Array.from({ length: 76 }, () => ({ x: cCv.width/2+(Math.random()-.5)*260, y: cCv.height*.35, vx:(Math.random()-.5)*10, vy:-Math.random()*9-3, w:6+Math.random()*6, h:4+Math.random()*4, rot:Math.random()*6.28, vr:(Math.random()-.5)*.22, c:cols[Math.floor(Math.random()*cols.length)], life:1 }));
+        const cols = ['#efe0b8','#c9ae72','#ffffff','#d8be84'];
+        const ps = Array.from({ length: 72 }, () => ({ x: cCv.width/2+(Math.random()-.5)*260, y: cCv.height*.35, vx:(Math.random()-.5)*10, vy:-Math.random()*9-3, w:6+Math.random()*6, h:4+Math.random()*4, rot:Math.random()*6.28, vr:(Math.random()-.5)*.22, c:cols[Math.floor(Math.random()*cols.length)], life:1 }));
         cancelAnimationFrame(anim);
         (function step() {
           cCtx.clearRect(0,0,cCv.width,cCv.height); let alive = false;
@@ -786,6 +611,7 @@
       $('btn-show-envelope').addEventListener('click', () => $('envelope-modal').classList.remove('is-closed'));
       $('btn-open-envelope').addEventListener('click', () => { $('envelope-modal').classList.add('is-closed'); confetti(); });
 
+      // Wish submit
       $('wish-form').addEventListener('submit', async (e) => {
         e.preventDefault();
         const name = $('wish-sender').value.trim(), rel = $('wish-relation').value, text = $('wish-text').value.trim();
@@ -794,7 +620,7 @@
         try { localStorage.setItem(WISHES_KEY, JSON.stringify(wishes)); } catch {}
         renderMarquee(); setMarqueePaused(false); $('wish-form').reset(); confetti();
         $('wishes').scrollIntoView({ behavior: 'smooth', block: 'center' });
-        const url = (data.apiUrl || '').trim();
+        const url = (CONFIG.apiUrl || '').trim();
         if (url) {
           $('wish-feedback').textContent = 'Đang gửi lên Google Sheets...';
           try { await fetch(url, { method:'POST', headers:{ 'Content-Type':'text/plain;charset=utf-8' }, body: JSON.stringify({ type:'wish', name, rel, text }) }); $('wish-feedback').textContent = 'Đã đăng lời chúc cho mọi người!'; updateSyncBadge('live', 'Đồng bộ trực tuyến'); toast(`Lời chúc của ${name} đã lưu & trượt lên màn hình!`); }
@@ -803,6 +629,7 @@
         setTimeout(() => { $('wish-feedback').textContent = ''; }, 4500);
       });
 
+      // RSVP submit
       let rsvpChoice = 'yes';
       document.querySelectorAll('.rsvp-opt').forEach((b) => b.addEventListener('click', () => {
         rsvpChoice = b.dataset.rsvp;
@@ -816,27 +643,24 @@
       }));
       $('rsvp-form').addEventListener('submit', async (e) => {
         e.preventDefault();
-        const g = $('rsvp-name').value.trim() || data.recipient, n = Number($('rsvp-count').value) || 1;
-        const url = (data.apiUrl || '').trim();
+        const g = $('rsvp-name').value.trim() || recipient, n = Number($('rsvp-count').value) || 1;
+        const url = (CONFIG.apiUrl || '').trim();
         if (url) { $('rsvp-status').textContent = 'Đang gửi xác nhận...'; try { await fetch(url, { method:'POST', headers:{ 'Content-Type':'text/plain;charset=utf-8' }, body: JSON.stringify({ type:'rsvp', name:g, attending:rsvpChoice, count:n }) }); } catch {} }
         $('rsvp-status').textContent = rsvpChoice === 'yes' ? `Đã ghi nhận: ${g} (${n} người) sẽ tham dự. Hẹn gặp bạn!` : `Cảm ơn ${g} đã gửi lời chúc từ xa!`;
         if (rsvpChoice === 'yes') confetti();
       });
 
+      // ICS & Copy
       $('btn-ics').addEventListener('click', () => {
-        const dt = parseDate(data.date), ts = data.time.match(/(\d{1,2})[:h](\d{2})/g) || ['08:00','11:30'];
-        const hh = (s,fb) => { const m=(s||fb).match(/(\d{1,2})[:h](\d{2})/); return m ? m[1].padStart(2,'0')+m[2]+'00' : '080000'; };
-        const ymd = `${dt.yyyy}${dt.mm}${dt.dd}`;
-        const ics = ['BEGIN:VCALENDAR','VERSION:2.0','BEGIN:VEVENT',`DTSTART:${ymd}T${hh(ts[0],'08:00')}`,`DTEND:${ymd}T${hh(ts[1],'11:30')}`,`SUMMARY:Lễ tốt nghiệp - ${data.name}`,`LOCATION:${data.venue}`,'END:VEVENT','END:VCALENDAR'].join('\r\n');
+        const ics = ['BEGIN:VCALENDAR','VERSION:2.0','BEGIN:VEVENT','DTSTART:20270110T093000','DTEND:20270110T120000',`SUMMARY:Lễ tốt nghiệp - ${CONFIG.name}`,`LOCATION:${CONFIG.address}`,`DESCRIPTION:${CONFIG.degree} - ${CONFIG.school}`,'END:VEVENT','END:VCALENDAR'].join('\r\n');
         const u = URL.createObjectURL(new Blob([ics], { type: 'text/calendar;charset=utf-8' }));
-        const a = document.createElement('a'); a.href = u; a.download = `le-tot-nghiep-${data.date}.ics`;
+        const a = document.createElement('a'); a.href = u; a.download = 'le-tot-nghiep-2027-01-10.ics';
         document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(u);
         toast('Đã tải file lịch sự kiện (.ics).');
       });
-      $('btn-copy-address').addEventListener('click', async () => { try { await navigator.clipboard.writeText(`${data.venue}, 01 Võ Văn Ngân, TP. Thủ Đức, TP.HCM`); toast('Đã copy địa chỉ HCM-UTE.'); } catch { toast('Không thể copy tự động.'); } });
+      $('btn-copy-address').addEventListener('click', async () => { try { await navigator.clipboard.writeText(CONFIG.address); toast('Đã copy địa chỉ HCM-UTE.'); } catch { toast('Không thể copy tự động.'); } });
       $('btn-copy-link-msg').addEventListener('click', async () => {
-        const dt = parseDate(data.date);
-        const msg = `🎓 THIỆP MỜI LỄ TỐT NGHIỆP\nTrân trọng kính mời ${data.recipient},\nĐến chung vui cùng ${data.name} (${data.degree} – HCM-UTE).\n📅 ${dt.weekday}, ${dt.slash} | ${data.time}\n📍 ${data.venue}\n✉️ ${data.contact}`;
+        const msg = `🎓 THIỆP MỜI LỄ TỐT NGHIỆP\nThân mời ${recipient} tham dự lễ tốt nghiệp của ${CONFIG.name} (${CONFIG.degree} – ${CONFIG.school}).\n📅 Chủ Nhật, 10/01/2027 | ${CONFIG.time}\n📍 ${CONFIG.venue}\n✉️ ${CONFIG.email}`;
         try { await navigator.clipboard.writeText(msg); toast('Đã copy lời mời gửi Zalo / Messenger.'); } catch { toast('Không thể copy tự động.'); }
       });
 
@@ -845,10 +669,9 @@
         document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
       } else document.querySelectorAll('.reveal').forEach((el) => el.classList.add('is-visible'));
 
-      fill(); render(); renderMarquee();
-      setInterval(updateCountdown, 1000);
+      renderMarquee();
       fetchRemoteWishes(true);
-      setInterval(() => { if (document.visibilityState === 'visible' && (data.apiUrl || '').trim()) fetchRemoteWishes(true); }, 25000);
+      setInterval(() => { if (document.visibilityState === 'visible' && (CONFIG.apiUrl || '').trim()) fetchRemoteWishes(true); }, 25000);
     })();
   </script>
 </body>
